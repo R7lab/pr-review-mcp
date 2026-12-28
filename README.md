@@ -86,6 +86,7 @@ mcp-publisher validate server.json
 
 ## Related R7lab Tools
 
+- **Git Diff, PR Security & Breaking-Change Review CLI Pro (`$7`)**: Standalone zero-dep Python unified-diff & local git-diff reviewer CLI with breaking-signature detection, redacted secret scanning, executive PR checklists, and SARIF 2.1.0 CI export — **[git-diff-pr-security-breaking-change-review-cli-pro](https://www.agensi.io/skills/git-diff-pr-security-breaking-change-review-cli-pro)**.
 - **OpenAPI Security Pro (`$9`)**: Combine PR diff review with full OpenAPI spec + live OWASP API security & latency grading — **[openapi-spec-owasp-api-security-latency-auditor-pro](https://www.agensi.io/skills/openapi-spec-owasp-api-security-latency-auditor-pro)**.
 - **Agent Security Pro (`$9`)**: Static prompt-injection & AI agent skill security scanner with SARIF export — **[ai-agent-skill-prompt-injection-security-auditor-pro](https://www.agensi.io/skills/ai-agent-skill-prompt-injection-security-auditor-pro)**.
 - **Hosted Remote MCP Hub**: Explore R7lab's live remote Streamable HTTP MCP suite at **[https://r7ai.xyz/mcp](https://r7ai.xyz/mcp)**.
