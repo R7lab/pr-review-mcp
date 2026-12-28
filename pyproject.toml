@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pr-review-mcp"
+version = "1.0.0"
+description = "Zero-dependency offline open-source Git Diff, PR Security, Breaking-Change & SARIF Review MCP server (pure Python stdlib)"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+authors = [{ name = "R7lab" }]
+keywords = ["mcp", "code-review", "pr-review", "git-diff", "breaking-changes", "security", "sarif", "static-analysis", "ci", "devsecops"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Software Development :: Quality Assurance",
+    "Topic :: Security",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/R7lab/pr-review-mcp"
+Repository = "https://github.com/R7lab/pr-review-mcp"
+Issues = "https://github.com/R7lab/pr-review-mcp/issues"
+"OpenAPI Security Pro" = "https://www.agensi.io/skills/openapi-spec-owasp-api-security-latency-auditor-pro"
+"Agent Security Pro" = "https://www.agensi.io/skills/ai-agent-skill-prompt-injection-security-auditor-pro"
+"Hosted Remote MCP" = "https://r7ai.xyz/mcp"
+
+[project.scripts]
+pr-review-mcp = "pr_review_mcp.server:main"
+
+[tool.setuptools.packages.find]
+include = ["pr_review_mcp*"]

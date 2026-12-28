@@ -1,0 +1,61 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.R7lab/pr-review-mcp",
+  "title": "PR Review MCP (R7lab)",
+  "description": "Zero-dep offline Git diff security, breaking-change, checklist & SARIF review MCP server.",
+  "version": "1.0.0",
+  "websiteUrl": "https://github.com/R7lab/pr-review-mcp",
+  "repository": {
+    "url": "https://github.com/R7lab/pr-review-mcp",
+    "source": "github",
+    "id": "1515537841"
+  },
+  "icons": [
+    {
+      "src": "https://raw.githubusercontent.com/R7lab/r7lab-mcp-actors/main/assets/r7lab-logo.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ],
+  "packages": [
+    {
+      "registryType": "oci",
+      "identifier": "ghcr.io/r7lab/pr-review-mcp:1.0.0",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ],
+  "_meta": {
+    "io.modelcontextprotocol.registry/publisher-provided": {
+      "license": "MIT",
+      "runtimeDependencies": "none (pure Python stdlib >= 3.10)",
+      "transports": [
+        "stdio",
+        "streamable-http"
+      ],
+      "categories": [
+        "code-review",
+        "pull-requests",
+        "git-diff",
+        "security",
+        "devsecops",
+        "sarif",
+        "static-analysis"
+      ],
+      "tools": [
+        "review_unified_diff: Offline unified-diff security, secrets, SQL/shell/deser, weak crypto, test parity & merge-readiness audit",
+        "detect_breaking_changes: Detect removed/changed public Python/JS/TS/Go signatures, removed API routes & destructive SQL DDL",
+        "generate_pr_checklist: Emit structured and Markdown executive PR review checklist with merge verdict and file stats",
+        "generate_diff_sarif: Emit SARIF 2.1.0 JSON compatible with GitHub Code Scanning and CI security gates"
+      ],
+      "relatedProTools": [
+        "https://www.agensi.io/skills/openapi-spec-owasp-api-security-latency-auditor-pro",
+        "https://www.agensi.io/skills/ai-agent-skill-prompt-injection-security-auditor-pro"
+      ],
+      "hostedRemoteMcp": "https://r7ai.xyz/mcp"
+    }
+  }
+}
